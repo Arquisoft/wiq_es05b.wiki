@@ -1,4 +1,4 @@
-# Participantes de la sesión (01-02-2024)
+# Participantes de la sesión 01/02/24
 
 Se integran en el grupo los siguientes participantes:
 
