@@ -23,4 +23,4 @@
 
 ## Implemented features
 
-- KanBan planner to keep track of tasks and their status.
+- Kanban planner to keep track of tasks and their status.
