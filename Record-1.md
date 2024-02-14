@@ -1,4 +1,5 @@
-# Session attendees of the meeting planned on 01/02/2024
+# Session attendees 
+> 01/02/2024
 
 Team integrants:
 
