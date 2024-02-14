@@ -1,4 +1,5 @@
-# Session attendees of the meeting planned on 08/02/2024
+# Session attendees
+> 08/02/2024
 
 - Luna Valdés
 - Donato Martín
