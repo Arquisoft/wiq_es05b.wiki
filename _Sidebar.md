@@ -1,3 +1,10 @@
 # WIQ_es05b
 
 ## [Home](https://github.com/Arquisoft/wiq_es05b/wiki)
+
+## Ordinary meetings.
+
+### [Record 1](https://github.com/Arquisoft/wiq_es05b/wiki/Record-1)
+### [Record 2](https://github.com/Arquisoft/wiq_es05b/wiki/Record-2)
+
+## Extraordinary meetings.
