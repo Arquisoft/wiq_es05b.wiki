@@ -11,5 +11,5 @@
 # Task to fulfill
 
 ## Implemented features
-- Some improvements on the documentation.
+- Some improvements in the documentation.
 - The app has been deployed.
