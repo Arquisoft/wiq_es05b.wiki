@@ -11,6 +11,7 @@
 ## Extraordinary meetings.
 
 ### [External Record 1](https://github.com/Arquisoft/wiq_es05b/wiki/External-Record-1)
+### [External Record 2](https://github.com/Arquisoft/wiq_es05b/wiki/External-Record-2)
 
 ## Architecture Decision Record
 
