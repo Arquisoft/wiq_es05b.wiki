@@ -14,4 +14,5 @@
 
 ## Architecture Decision Record
 
-### [ADR 01]()
+### [ADR 01](https://github.com/Arquisoft/wiq_es05b/wiki/ADR-01-‐-JavaScript)
+### [ADR 02](https://github.com/Arquisoft/wiq_es05b/wiki/ADR-02-‐-Wikidata)
