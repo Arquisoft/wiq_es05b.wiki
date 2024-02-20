@@ -10,4 +10,4 @@ Using React JS to make the user interfaces of the application
 
 # Cons
 - Complex concepts and advanced patterns to learn
-- Substantial ibrary and dependency requirements
+- Substantial library and dependency requirements
