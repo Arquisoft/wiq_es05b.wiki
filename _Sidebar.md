@@ -16,3 +16,5 @@
 
 ### [ADR 01](https://github.com/Arquisoft/wiq_es05b/wiki/ADR-01-‐-JavaScript)
 ### [ADR 02](https://github.com/Arquisoft/wiq_es05b/wiki/ADR-02-‐-Wikidata)
+### [ADR 03](https://github.com/Arquisoft/wiq_es05b/wiki/ADR-03-‐-Docker)
+### [ADR 04](https://github.com/Arquisoft/wiq_es05b/wiki/ADR-04-‐-React)
