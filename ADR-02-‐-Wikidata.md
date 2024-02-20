@@ -1,5 +1,5 @@
 # Decision
-Using Wikidata to get data for the app questions
+Using Wikidata to get data for the application questions
 
 # Status
 ✔️ Accepted
