@@ -1,5 +1,5 @@
 # Decision
-Using React JS to make the user interfaces of our app
+Using React JS to make the user interfaces of the application
 
 # Status
 ✔️ Accepted
