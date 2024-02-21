@@ -12,5 +12,3 @@
 ## Decision making
 
 - Splitting the documentation tasks
-
-## Implemented features
