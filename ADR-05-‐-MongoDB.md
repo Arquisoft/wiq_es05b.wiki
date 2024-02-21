@@ -9,5 +9,5 @@ Using MongoDB to store the data for the application
 - Simple query syntax
 
 ## Cons
-- As a NoSQL document database, is the first database of this type the team uses
+- As a NoSQL document database, it is the first database of this type the team uses
 - Joining documents can be a tedious task
