@@ -1,13 +1,13 @@
 # Decision
 Using Docker to deploy the application
 
-# Status
+## Status
 ✔️ Accepted
 
-# Pros
+## Pros
 - Fast and easy deployment
 - Requires little active memory to run
 
-# Cons
+## Cons
 - Outdated documentation
 - Switching to docker from other virtual machines can be difficult
