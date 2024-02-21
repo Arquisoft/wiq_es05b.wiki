@@ -1,13 +1,13 @@
 # Decision
 Using React JS to make the user interfaces of the application
 
-# Status
+## Status
 ✔️ Accepted
 
-# Pros
+## Pros
 - Component-Based Architecture, allowing to update parts of a webpage individually
 - Versatility and enhanced customization
 
-# Cons
+## Cons
 - Complex concepts and advanced patterns to learn
 - Substantial library and dependency requirements
