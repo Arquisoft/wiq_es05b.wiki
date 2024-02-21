@@ -1,13 +1,13 @@
 # Decision
 Using MongoDB to store the data for the application
 
-# Status
+## Status
 ✔️ Accepted
 
-# Pros
+## Pros
 - High speed and availability
 - Simple query syntax
 
-# Cons
+## Cons
 - As a NoSQL document database, is the first database of this type the team uses
 - Joining documents can be a tedious task
