@@ -7,7 +7,7 @@
 - Rubén Rubio
 - Álvaro García
 
-# Task to fulfill
+# Tasks to fulfill
 
 ## Investigation
 
