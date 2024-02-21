@@ -1,11 +1,11 @@
 # Decision
 Using Wikidata to get data for the application questions
 
-# Status
+## Status
 ✔️ Accepted
 
-# Pros
+## Pros
 - Easy obtaining of data with one simple request
 
-# Cons
+## Cons
 - The need to learn Sparql and RDF
