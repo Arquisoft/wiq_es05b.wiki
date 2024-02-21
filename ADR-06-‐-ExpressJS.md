@@ -1,12 +1,12 @@
 # Decision
 Using ExpressJS for the application's backend
 
-# Status
+## Status
 ✔️ Accepted
 
-# Pros
+## Pros
 - Simple and flexible
 
-# Cons
-- It's new for the team so it will need learning
+## Cons
+- It's new for the team so it will need research
 - Lacks structure or convention for organizing your code
