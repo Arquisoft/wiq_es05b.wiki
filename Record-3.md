@@ -8,7 +8,7 @@
 - Rubén Rubio
 - Álvaro García
 
-# Task to fulfill
+# Tasks to fulfill
 
 ## Implemented features
 - Some improvements in the documentation.
