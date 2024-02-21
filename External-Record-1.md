@@ -7,7 +7,7 @@
 - Rubén Rubio
 - Álvaro García
 
-# Task to fulfill
+# Content
 
 ## Decision making
 
