@@ -2,18 +2,18 @@
 
 ## [Home](https://github.com/Arquisoft/wiq_es05b/wiki)
 
-## Ordinary meetings.
+## Ordinary meetings
 
 ### [Record 1](https://github.com/Arquisoft/wiq_es05b/wiki/Record-1)
 ### [Record 2](https://github.com/Arquisoft/wiq_es05b/wiki/Record-2)
 ### [Record 3](https://github.com/Arquisoft/wiq_es05b/wiki/Record-3)
 
-## Extraordinary meetings.
+## Extraordinary meetings
 
 ### [External Record 1](https://github.com/Arquisoft/wiq_es05b/wiki/External-Record-1)
 ### [External Record 2](https://github.com/Arquisoft/wiq_es05b/wiki/External-Record-2)
 
-## Architecture Decision Record
+## Architecture decision record
 
 ### [ADR 01](https://github.com/Arquisoft/wiq_es05b/wiki/ADR-01-‐-JavaScript)
 ### [ADR 02](https://github.com/Arquisoft/wiq_es05b/wiki/ADR-02-‐-Wikidata)
