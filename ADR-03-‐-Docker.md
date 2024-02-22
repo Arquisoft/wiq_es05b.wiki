@@ -14,4 +14,4 @@ Using Docker to deploy the application
 
 ## Alternatives
 
-- No real alternatives are took into account as docker is a modern deployment standard for web apps.
+- No alternatives are took into account as we consider docker to be a modern deployment standard for web apps.
