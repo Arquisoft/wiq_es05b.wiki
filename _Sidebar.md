@@ -7,6 +7,7 @@
 ### [Record 1](https://github.com/Arquisoft/wiq_es05b/wiki/Record-1)
 ### [Record 2](https://github.com/Arquisoft/wiq_es05b/wiki/Record-2)
 ### [Record 3](https://github.com/Arquisoft/wiq_es05b/wiki/Record-3)
+### [Record 4](https://github.com/Arquisoft/wiq_es05b/wiki/Record-4)
 
 ## External meetings
 
