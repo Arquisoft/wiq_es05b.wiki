@@ -17,7 +17,7 @@
 ## Architecture decision record
 
 ### [ADR 01](https://github.com/Arquisoft/wiq_es05b/wiki/ADR-01-‐-JavaScript)
-### [ADR 02](https://github.com/Arquisoft/wiq_es05b/wiki/ADR-02-‐-QG Microservice)
+### [ADR 02](https://github.com/Arquisoft/wiq_es05b/wiki/ADR-02-‐-QG%20Microservice)
 ### [ADR 03](https://github.com/Arquisoft/wiq_es05b/wiki/ADR-03-‐-Docker)
 ### [ADR 04](https://github.com/Arquisoft/wiq_es05b/wiki/ADR-04-‐-React)
 ### [ADR 05](https://github.com/Arquisoft/wiq_es05b/wiki/ADR-05-‐-MongoDB)
