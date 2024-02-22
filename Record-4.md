@@ -28,15 +28,14 @@ We've decided to split the main functionality of the app in the following user h
 
 - Once the prototype is completed, implement them
 
- 
 ## First Deliverable Corrections
-- Revise quality goals priorities, reduce them in number
-- Revise the ADRs and Constraints and redraw the line more clearly
-- Revise external resources licenses
+- Review quality goals priorities, reduce them in number
+- Review the ADRs and Constraints and redraw the line more clearly
+- Review external resources licenses
 - Reference question generation module in doc
 - Change level diagrams to make them more cohesive
 - Add color Color COLOR COLORRRR MOREEE COLOR!!
 - Fix symbols and hidden messages
-- Include alternatives in ADR
+- Include alternatives in ADRs
 - Remove all comments
-- Revise technical debt
+- Review technical debt
