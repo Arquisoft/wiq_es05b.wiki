@@ -1,1 +1,1 @@
-<b style="text-align: center">Arquisoft - University of Oviedo</b>
+# Arquisoft - University of Oviedo
