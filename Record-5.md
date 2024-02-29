@@ -13,7 +13,7 @@
 
 - Research how to internationalize a react app
 - Trunk based development
-- Now the project is called "Conoce y Triunfa"
+- Now the project is called "Conocer y Triunfar"
 - Color palette decided
 
 ## Sugestions (By Augusto)
