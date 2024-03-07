@@ -5,7 +5,9 @@
 - Donato Martín
 - David Álvarez
 - Álvaro García
-(No Rubén today)
+
+![image](https://github.com/Arquisoft/wiq_es05b/assets/92989546/98ee79c9-092c-405a-9178-e456e64ec9f0)
+- Rubén assisted on remote
 
 # Content
 
