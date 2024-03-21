@@ -1,5 +1,4 @@
 # Record 1
-
 > 01/02/2024
 
 ## Session Attendees
@@ -11,7 +10,6 @@
 - Álvaro García
 
 # Record 2
-
 > 08/02/2024
 
 ## Session attendees
@@ -21,8 +19,6 @@
 - David Álvarez
 - Rubén Rubio
 - Álvaro García
-
-# Content
 
 ## Investigation
 
@@ -42,7 +38,6 @@
 - Kanban planner to keep track of tasks and their status.
 
 # Record 3
-
 > 15/02/2024
 
 ## Session attendees
@@ -53,14 +48,11 @@
 - Rubén Rubio
 - Álvaro García
 
-# Content
-
 ## Implemented features
 - Some improvements in the documentation.
 - The app has been deployed.
 
-´# Record 4
-
+# Record 4
 > 22/02/2024
 
 # Session attendees 
@@ -105,7 +97,6 @@ We've decided to split the main functionality of the app in the following user h
 - Review technical debt
 
 # Record 5
-
 > 29/02/2024
 
 # Session attendees 
@@ -142,7 +133,6 @@ technical debt:
 - Careful with flags, do not leave them alone without text.
 
 # Record 6
-
 > 07/03/2024
 
 # Session attendees
@@ -153,9 +143,9 @@ technical debt:
 - Álvaro García
 
 # Record 7
+> 29/02/2024
 
 # Session attendees 
-> 29/02/2024
 
 - Luna Valdés
 - Donato Martín
