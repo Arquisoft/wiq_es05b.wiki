@@ -1,10 +1,10 @@
-- [ADR 01 - JavaScript](#adr-01-javascript)
-- [ADR 02 - QG Microservice](#adr-02-qg-microservice)
-- [ADR 03 - Docker](#adr-03-docker)
-- [ADR 04 - React](#adr-04-react)
-- [ADR 05 - MongoDB](#adr-05-mongodb)
-- [ADR 06 - ExpressJS](#adr-06-expressjs)
-- [ADR 07 - TBD](#adr-07-tbd)
+- [ADR 01 - JavaScript](#adr-01---javascript)
+- [ADR 02 - QG Microservice](#adr-02---qg-microservice)
+- [ADR 03 - Docker](#adr-03---docker)
+- [ADR 04 - React](#adr-04---react)
+- [ADR 05 - MongoDB](#adr-05---mongodb)
+- [ADR 06 - ExpressJS](#adr-06---expressjs)
+- [ADR 07 - TBD](#adr-07---tbd)
 
 # ADR 01 - Javascript
 
