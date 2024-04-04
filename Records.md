@@ -231,5 +231,4 @@ technical debt:
 
 - ruben was banned from front-end
 - siwofi y turnuri new jordiservices names
-- replicate databases between jordis, history-ranking and userservice auth
-- Make user and auth service to one unique service
+- replicate databases between jordis, history-ranking
