@@ -27,6 +27,9 @@
 - [Record 8](#record-8)
   - [Session attendees](#session-attendees-7)
   - [Decision making](#decision-making-5)
+- [Record 9](#record-9)
+  - [Session attendees](#session-attendees-8)
+  - [Decision making](#decision-making-6)
 
 
 # Record 1
@@ -210,6 +213,18 @@ technical debt:
 
 ## Decision making
 
-- End game
-- Jordifight
-- Testing
+- End game is urgent
+- Testing should be started ASAP
+
+# Record 9
+> 04/04/2024
+
+## Session attendees
+
+- Luna Valdés
+- Donato Martín
+- David Álvarez
+- Rubén Rubio
+- Álvaro García
+
+## Decision making
