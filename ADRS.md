@@ -1,119 +1,107 @@
-- [ADR 01 - JavaScript](#adr-01---javascript)
-- [ADR 02 - QG Microservice](#adr-02---qg-microservice)
-- [ADR 03 - Docker](#adr-03---docker)
-- [ADR 04 - React](#adr-04---react)
-- [ADR 05 - MongoDB](#adr-05---mongodb)
-- [ADR 06 - ExpressJS](#adr-06---expressjs)
-- [ADR 07 - TBD](#adr-07---tbd)
 
 # ADR 01 - Javascript
 
-## Decision
+## Decision Accepted ✅
+
 Using JavaScript to code the application's frontend and backend
 
-### Status
-✔️ Accepted
-
 ### Pros
-- It's an interpreted lightweight programming language, which cuts down on the time needed for compilation.
-- It's simple to learn and versatile
+- JavaScript is an interpreted lightweight programming language, which significantly reduces the time required for compilation, resulting in faster development cycles.
+- JavaScript's simplicity and versatility make it an ideal choice for both frontend and backend development, allowing developers to effortlessly switch between different platforms and frameworks.
+- JavaScript's widespread adoption and extensive community support provide developers with a vast array of resources, libraries, and frameworks, empowering them to build robust and scalable applications.
+- JavaScript's dynamic nature allows for flexible and agile development, enabling developers to quickly iterate and adapt to changing requirements.
 
 ### Cons
-- The team hasn't used JavaScript a lot so learning new things will be needed
-- Poor debugging
+- Steep learning curve for team members unfamiliar with JavaScript, requiring additional time and effort for training.
+- Limited debugging capabilities, potentially leading to longer troubleshooting and bug-fixing cycles.
+- Lack of strong typing and compile-time checks may result in more runtime errors and potential issues.
+- JavaScript's dynamic nature can make code maintenance and refactoring more challenging.
 
 ### Alternatives
 
-- Using other frontend technologies: This would not be fit for our project since it is possible that compatibility issues may arise due to JavaScript being the main most use frontend technology to Date.
-- Using other backend technologies: Php still is the most used backend technology in 2024, but using nodejs will definetely reduce costs and times as it decreases research and documentation tasks for the general purpose developers (the whole team).
-- Developing a desktop/local app instead of a web-based system: This would definetely eliminate the deployment hell web apps involve, but a web app will provide a more consistent user base due to the web's ease of access and the tools each client's navigator include.
-
+- Using other frontend technologies: This would not be fit for our project since it is possible that compatibility issues may arise due to JavaScript being the predominant frontend technology to date.
+- Using other backend technologies: While PHP is still widely used as a backend technology in 2024, leveraging Node.js will undoubtedly reduce costs and development time by minimizing research and documentation tasks for the general-purpose developers within the team.
+- Developing a desktop/local app instead of a web-based system: While this approach would eliminate the deployment complexities associated with web apps, a web-based system offers a more consistent user base due to the ease of access and the tools available in each client's web browser.
 
 # ADR 02 - QG Microservice
 
-## Decision
+## Decision Accepted ✅
+
 Creating a new microservice for the question generation service.
 
-### Status
-✔️ Accepted
-
 ### Pros
-- The architectural design of the project gets severly improved.
-- The service becomes easier to reuse, maintain and scale.
+- The architectural design of the project is significantly improved, leading to better scalability, maintainability, and reusability.
+- The new microservice allows for easier integration with other services and systems.
+- The separation of concerns enhances the overall modularity and flexibility of the application.
 
 ### Cons
-- A new service will need to be created (implying all the work related).
+- A new service will need to be created, implying additional work for the team.
 
 ### Alternatives
 
-- Implementing it in an already existing service: This would not make much sense because there are no actual alternatives were the new functionality fits properly.
-
+- Implementing it in an already existing service: This approach does not align with the project's requirements as there are no suitable alternatives where the new functionality can be seamlessly integrated.
 
 # ADR 03 - Docker
 
-## Decision
+## Decision Accepted ✅
+
 Using Docker to deploy the application.
 
-### Status
-✔️ Accepted
-
 ### Pros
-- Fast and easy deployment.
-- Requires little active memory to run.
+- Docker enables fast and effortless deployment, reducing the time and effort required for setting up the application environment.
+- Docker containers require minimal active memory to run, optimizing resource utilization.
 
 ### Cons
-- Outdated documentation.
-- Switching to docker from other virtual machines can be difficult.
+- Outdated documentation may pose challenges when troubleshooting or seeking guidance.
+- Migrating from other virtualization technologies to Docker may involve a learning curve and potential complexities.
 
 ### Alternatives
 
-- No alternatives are took into account as we consider docker to be a modern deployment standard for web apps.
-
+- No alternatives were considered as Docker is regarded as the modern deployment standard for web applications.
 
 # ADR 04 - React
 
-## Decision
-Using React JS to make the user interfaces of the application.
+## Decision Accepted ✅
 
-### Status
-✔️ Accepted
+Using React JS to create the user interfaces of the application.
 
 ### Pros
-- Component-Based Architecture, allowing to update parts of a webpage individually.
-- Versatility and enhanced customization.
+- React's component-based architecture allows for granular updates of specific parts of a webpage, resulting in improved performance and user experience.
+- React offers unparalleled versatility and extensive customization options, enabling developers to create visually stunning and interactive interfaces.
 
 ### Cons
-- Complex concepts and advanced patterns to learn.
-- Substantial library and dependency requirements.
+- Mastering React requires understanding complex concepts and advanced patterns, which may require additional learning and practice.
+- React has a substantial library and dependency ecosystem, which may increase the initial setup and maintenance overhead.
 
 ### Alternatives
-- Using Javascript natively: This will take too much effort, time, sweat and tears. Also the frontend will look nicer 😇.
-- Other Javascript frameworks: The base project already uses react and also other frameworks do not have such a big community as react does, so they don't feel like good alternatives either.
-
+- Using JavaScript natively: Opting for native JavaScript development would demand significant effort, time, and expertise, while also compromising the aesthetics and functionality of the frontend.
+- Other JavaScript frameworks: Although there are alternative frameworks available, React's large and vibrant community support, coupled with its extensive ecosystem, make it the preferred choice for the project.
 
 # ADR 05 - MongoDB
 
-## Decision
-Using MongoDB to store the data for the application
+## Decision Accepted ✅
+
+Using MongoDB as our primary database technology.
 
 ### Status
 ✔️ Accepted
 
 ### Pros
-- High speed and availability
-- Simple query syntax
+- MongoDB offers high speed and availability, ensuring optimal performance and minimal downtime.
+- The simple query syntax of MongoDB simplifies database operations and enhances developer productivity.
+- MongoDB provides seamless integration and excellent support for JavaScript, aligning well with the project's technology stack.
 
 ### Cons
-- It is the first time the teams uses a NonSql database for a project
-- Joining documents can be a tedious task
+- Adopting a NoSQL database for the first time may require the team to familiarize themselves with new concepts and practices.
+- Joining documents in MongoDB can be a more involved and time-consuming task compared to traditional relational databases.
 
 ### Alternatives
 - Using other types of databases: even though we have more knowledge of relational databases, a document database has a flexible schema, making it a practical solution to online user profiles by storing the attributes that are specific to each user.
 
-
 # ADR 06 - ExpressJS
 
-## Decision
+## Decision Accepted ✅
+
 Using ExpressJS for the application's backend
 
 ### Status
@@ -132,7 +120,8 @@ Using ExpressJS for the application's backend
 
 # ADR 07 - TBD
 
-## Decision
+## Decision Accepted ✅
+
 Changing from Gitflow to Trunk Based Development
 
 ### Status
