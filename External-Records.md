@@ -1,31 +1,29 @@
 # Record 1
-# Session attendees
 > 14/02/2024
+
+## Session attendees
 
 - Luna Valdés
 - Donato Martín
 - David Álvarez
 - Rubén Rubio
 - Álvaro García
-
-# Content
 
 ## Decision making
 
 - Splitting the documentation tasks
 
 # Record 2
-
-# Session attendees
 > 20/02/2024
+
+## Session attendees
+
 
 - Luna Valdés
 - Donato Martín
 - David Álvarez
 - Rubén Rubio
 - Álvaro García
-
-# Content
 
 ## Decision making
 
