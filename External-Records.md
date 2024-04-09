@@ -30,14 +30,13 @@
 
 - Accept ADRs
 
-![DogJumpGIF](https://github.com/Arquisoft/wiq_es05b/assets/92989546/78179a47-dce1-4327-922a-61a1d92855a0)
-
-
 ## Implemented features
 
 - Reviewed and fixed documentation typos.
 - Some advances on react.
 - Documentation deployment.
+
+![DogJumpGIF](https://github.com/Arquisoft/wiq_es05b/assets/92989546/78179a47-dce1-4327-922a-61a1d92855a0)
 
 # Record 3
 > 23/03/24
