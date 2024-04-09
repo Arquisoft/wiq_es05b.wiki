@@ -63,6 +63,7 @@
 - Donato Martín
 - David Álvarez
 - Rubén Rubio
+- Álvaro García
 
 ## Decision making
 
@@ -72,5 +73,3 @@
 - Merge ranking and history
 
 ![DogLookingGIF](https://github.com/Arquisoft/wiq_es05b/assets/92989546/db93c3d7-0e73-42fb-8094-d15f34c246ab)
-
-- Álvaro García
