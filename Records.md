@@ -198,3 +198,24 @@ technical debt:
 - ruben was banned from front-end
 - siwofi y turnuri new jordiservices names
 - replicate databases between jordis, history-ranking
+
+# Record 10
+> 11/04/2024
+
+## Session attendees
+
+- Luna Valdés
+- Donato Martín
+- David Álvarez
+- Rubén Rubio
+- Álvaro García
+
+## Decision making
+
+- fix documentation v.33
+- develop optional requirements
+  - multiplayer
+  - game modes
+  - friend system 
+  - mobile version ?????
+- fix rounding on ranking
