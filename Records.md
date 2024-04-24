@@ -219,3 +219,20 @@ technical debt:
   - friend system 
   - mobile version ?????
 - fix rounding on ranking
+
+# Record 11
+> 18/04/2024
+
+## Session attendees
+
+- Luna Valdés
+- Donato Martín
+- David Álvarez
+- Rubén Rubio
+- Álvaro García
+
+## Decision making
+
+- IMPROVE COVERAGE
+- IMPLEMENT PROMETHEUS/GRAFANA
+- Group system impl
