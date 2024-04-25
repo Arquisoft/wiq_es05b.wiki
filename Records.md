@@ -236,3 +236,16 @@ technical debt:
 - IMPROVE COVERAGE
 - IMPLEMENT PROMETHEUS/GRAFANA
 - Group system impl
+
+# Record 12
+> 25/04/2024
+
+## Session attendees
+
+- Luna Valdés
+- Donato Martín
+- David Álvarez
+- Álvaro García
+
+## Decision making
+- Make presentation
