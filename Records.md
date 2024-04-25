@@ -242,6 +242,7 @@ technical debt:
 
 ## Session attendees
 
+- Luna Valdés
 - Donato Martín
 - David Álvarez
 - Álvaro García
