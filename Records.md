@@ -242,10 +242,11 @@ technical debt:
 
 ## Session attendees
 
-- Luna Valdés
 - Donato Martín
 - David Álvarez
 - Álvaro García
 
 ## Decision making
+
 - Make presentation
+- Finish testing for coverage
