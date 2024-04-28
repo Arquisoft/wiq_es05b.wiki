@@ -89,7 +89,7 @@
 
 - More time to answer questions
 - Usability testing
-- Added howTo page
+- Add howTo page
 
 
 ![10f1c39e9cacdf8542c0575d910ef3dd](https://github.com/Arquisoft/wiq_es05b/assets/144900498/c3b6b656-08cb-4486-89da-ede045351383)
