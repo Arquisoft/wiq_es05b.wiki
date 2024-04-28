@@ -73,3 +73,20 @@
 - Merge ranking and history
 
 ![DogLookingGIF](https://github.com/Arquisoft/wiq_es05b/assets/92989546/db93c3d7-0e73-42fb-8094-d15f34c246ab)
+
+# Record 5
+> 28/04/24
+
+## Session attendees
+
+- Luna Valdés
+- Donato Martín
+- David Álvarez
+- Rubén Rubio
+- Álvaro García
+
+## Decision making
+
+- More time to answer questions
+- Usability testing
+- Added howTo page
