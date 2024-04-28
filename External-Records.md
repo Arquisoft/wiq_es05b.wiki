@@ -91,4 +91,9 @@
 - Usability testing
 - Added howTo page
 
-![DogSmilingGif](https://github.com/Arquisoft/wiq_es05b/assets/144900498/d2ad029f-6c40-45c1-9c32-79084f163b41)
+
+![10f1c39e9cacdf8542c0575d910ef3dd](https://github.com/Arquisoft/wiq_es05b/assets/144900498/c3b6b656-08cb-4486-89da-ede045351383)
+
+
+
+
