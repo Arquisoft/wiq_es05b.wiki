@@ -239,3 +239,21 @@ Using the ELK Stack (Elasticsearch, Logstash, and Kibana) for logging and monito
 ### :bulb: Alternatives
 - Using managed logging and monitoring services: Services like AWS CloudWatch or Google Stackdriver offer managed solutions but can be expensive and less customizable.
 - Simplified logging solutions: Tools like Splunk or Sumo Logic provide similar functionalities but might not offer the same level of flexibility or cost-effectiveness for large volumes of logs.
+
+# ADR 12 - Self Hosted GH Action Runners
+
+## Decision Accepted :white_check_mark:
+
+Using the deploy machine as a host for the heavier tasks in the autodeployment.
+
+### :rocket: Pros
+- It is a fun feature
+- It makes our team waste fewer Github resources
+- Quicker execution of the heavier tasks
+
+### :warning: Cons
+- The self host could stop working if the machine is down, but since there is not point in deploying if the machine is down it does not constitute a big deal to the project.
+
+### :bulb: Alternatives
+- Using github free hosted runners, this is slow, limited and not fun.
+- Using github enterprise plan runners, this is way to expensive for our goals.
