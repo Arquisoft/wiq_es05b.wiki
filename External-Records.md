@@ -95,5 +95,8 @@
 ![10f1c39e9cacdf8542c0575d910ef3dd](https://github.com/Arquisoft/wiq_es05b/assets/144900498/c3b6b656-08cb-4486-89da-ede045351383)
 
 
+# Record 6
+
+![2024-04-30_20 34 12](https://github.com/Arquisoft/wiq_es05b/assets/92989546/a3c886b4-57bc-45d0-85bd-fdf9a951bdbf)
 
 
